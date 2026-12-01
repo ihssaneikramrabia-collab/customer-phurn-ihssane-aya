@@ -109,7 +109,7 @@ label {
 # =========================
 @st.cache_resource
 def load_model():
-    return joblib.load("C:\\Users\\GRAM\\Desktop\\TP3 ML\\best_churn_model.pkl")
+    return joblib.load ( "best_churn_model.pkl")
 
 try:
     model = load_model()
